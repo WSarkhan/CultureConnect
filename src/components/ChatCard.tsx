@@ -15,10 +15,10 @@ interface Chat {
 }
 
 interface ProfileData {
+  id: string;
   avatar_url: string;
   first_name: string;
   second_name: string;
-  email: string;
   bio: string;
 }
 
@@ -69,13 +69,8 @@ export default function ChatCard({ chat }: Props): JSX.Element {
   useEffect(() => {
     if (!currentUser || profileData.length === 0) return;
 
-    const currentUserProfile = profileData.find(
-      (profile) => profile.email === currentUser.email
-    );
-    if (!currentUserProfile) return;
-
     const otherUserProfile = profileData.find(
-      (profile) => profile.email !== currentUser.email
+      (profile) => profile.id !== currentUser.id
     );
     if (!otherUserProfile) return;
 
