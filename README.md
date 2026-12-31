@@ -55,7 +55,9 @@ cd CultureConnect
 npm ci
 ```
 
-Create a file named `.env` with the details of your own Supabase project:
+Create a [Supabase](https://supabase.com) project, then paste [supabase/setup.sql](supabase/setup.sql) into its SQL Editor and run it.
+
+Create a file named `.env` with your project's details:
 
 ```sh
 EXPO_PUBLIC_SUPABASE_URL=your-project-url
@@ -67,8 +69,6 @@ Then start the app:
 ```sh
 npm start
 ```
-
-The database setup isn't in this repo yet, so a new Supabase project won't have the tables the app needs.
 
 ## Team
 

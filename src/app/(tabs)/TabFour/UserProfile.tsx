@@ -49,7 +49,7 @@ export default function ProfileDataScreen() {
         }
 
         if (data) {
-          setProfileData(data);
+          setProfileData({ ...data, email: user.data.user?.email });
           setIsLoading(false);
         }
       }
